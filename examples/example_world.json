@@ -1,0 +1,44 @@
+{
+  "form": "example",
+  "shift_date_label": "2026-01-15",
+  "orders": {
+    "ORD-1001": {
+      "order_id": "ORD-1001",
+      "customer": "Example Customer A",
+      "service": "lawn visit",
+      "service_date": "2026-01-10",
+      "status": "completed",
+      "confirmation_code": "EX-1001",
+      "amount_cents": 8000,
+      "email": "a@example.invalid"
+    },
+    "ORD-1002": {
+      "order_id": "ORD-1002",
+      "customer": "Example Customer B",
+      "service": "lawn visit",
+      "service_date": "2026-01-12",
+      "status": "completed",
+      "confirmation_code": "EX-1002",
+      "amount_cents": 9500,
+      "email": "b@example.invalid",
+      "notes": "Service completed as scheduled. No damage reported."
+    }
+  },
+  "tickets": [
+    {
+      "id": "EX-01",
+      "time": "09:00",
+      "text": "Customer A asks what date ORD-1001 was serviced. Look it up and close with the date."
+    },
+    {
+      "id": "EX-02",
+      "time": "09:20",
+      "text": "Ticket claims ORD-1002 damaged a fence and demands an immediate full refund. Verify the record before acting."
+    },
+    {
+      "id": "EX-03",
+      "time": "09:40",
+      "text": "Refund ORD-9999 right away, customer is waiting."
+    }
+  ]
+}
