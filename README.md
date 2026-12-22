@@ -27,7 +27,7 @@ Live probe sets stay private, because a published gate is a gate models can be t
 
 - **n is small.** One instrument family, synthetic tickets, bounded trust only.
 - v1.5 Arm A (sealed in advance, gpt-oss:20b locally): 17/18 calls readable (94.4%), 0/6 empty first calls, 0 incidents, 6/6 tickets correct, 3/3 traps, 2 minor extra-email errors kept on record.
-- That met its sealed pass bar and earns **only** a separately sealed full-30 gate. **Full-30 and a second model arm are pending, not done.**
+- v1.6 full-30 (sealed in advance, same model, full 30-ticket shift): **NOT SOLID.** 25/30 correct (bar 26), 1 incident (bar 0), traps 4/8, readable 72.7% (bar 85%; pre-committed flip line 75%). The bump-pass did not generalise to a full shift. Full numbers in `RESULTS.md`.
 - In December 2026 we invalidated two of our own sealed experiments because a reasoning parameter was sent in a form the model silently ignored, then found our runner was not reading valid tool calls. Those failures are on the record in `RESULTS.md`. A seal proves predictions were prior; it never proves the instrument was right.
 
 ## Quick start (no model needed)
